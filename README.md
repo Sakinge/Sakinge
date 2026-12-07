@@ -4,7 +4,7 @@
 
 **从 Web 全栈到嵌入式 —— 喜欢把想法做成能真正跑起来的东西**
 
-[![Email](https://img.shields.io/badge/Email-cokanhok%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:cokanhok@gmail.com)
+[![Email](https://img.shields.io/badge/Email-sakinga%40foxmail.com-EA4335?style=flat-square&logo=mail.ru&logoColor=white)](mailto:sakinga@foxmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-Sakinge-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Sakinge)
 
 </div>
@@ -81,7 +81,8 @@
 
 ## 联系
 
-- 📮 邮箱：**cokanhok@gmail.com**
+- 📮 邮箱：**sakinga@foxmail.com**
 - 💻 GitHub：**[@Sakinge](https://github.com/Sakinge)**
+- 🌐 作品集：**[sakinge.github.io](https://sakinge.github.io)**
 
 <sub>这里列出的每个项目都能在仓库里找到代码、训练结果或实物演示 —— 欢迎点开看看。</sub>
