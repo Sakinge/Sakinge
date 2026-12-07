@@ -55,6 +55,13 @@
 
 `STM32` `C` `Keil MDK` `标准外设库`
 
+### 🧩 硬件 · [STM32 最小系统板 + 血氧检测模块](https://github.com/Sakinge/stm32-minimum-system-board)
+
+立创 EDA 完成的两块板：STM32F103C8T6 最小系统板（9 个功能模块）+ MAX30102 血氧检测小板
+（独立 1.8V 供电 + MOS 电平转换）。双层板、DRC 0 错误，**工程源文件随仓库提供**，可直接导入修改。
+
+`立创 EDA` `PCB 设计` `MAX30102` `硬件设计`
+
 ---
 
 ## 技术栈
