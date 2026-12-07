@@ -1,0 +1,71 @@
+<div align="center">
+
+# 你好，我是 Sakinge 👋
+
+**从 Web 全栈到嵌入式 —— 喜欢把想法做成能真正跑起来的东西**
+
+[![Email](https://img.shields.io/badge/Email-cokanhok%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:cokanhok@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-Sakinge-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Sakinge)
+
+</div>
+
+---
+
+## 项目
+
+### 🧠 AI 应用 · [AI 智能错题批改与学情分析平台](https://github.com/Sakinge/smart-wrongbook-grading)
+
+上传一份 PDF / Word 作业，DeepSeek 自动提取题目、逐题批改评分、归集错题本，并生成学情分析报告。
+一个完整的 Web 应用：6 个功能模块、25 个 REST 接口、47 项端到端自动检查。
+
+`Flask` `SQLite` `DeepSeek API` `Chart.js` `Jinja2`
+
+### 📈 时序预测 · [基于 iTransformer 的 PWV 预测](https://github.com/Sakinge/pwv-forecast-itransformer)
+
+用 iTransformer（ICLR 2024）做可降水量的多步预测，独立完成 5 组对照实验与 5 次训练。
+最优配置 MAE 0.0667 / MSE 0.0088，含完整指标、预测曲线与绘图脚本。
+
+`PyTorch` `iTransformer` `Time Series`
+
+### 🚗 强化学习 · [DQN 玩 CarRacing](https://github.com/Sakinge/dqn-car-racing-lab)
+
+用 DQN / DDQN 训练智能体玩 Gymnasium 的 CarRacing-v2。
+自己修复了 FrameStack 负步长与绘图后端两处兼容性问题，独立训练出 100k / 200k 步的检查点。
+
+`PyTorch` `DQN` `Gymnasium` `Box2D`
+
+### 👁️ 计算机视觉 · [YOLOv5 单类人形检测复现](https://github.com/Sakinge/yolov5-person-detection-repro)
+
+复现单类（person）检测工程：100 轮训练、mAP@0.5 = 0.814，并自己写了一版网页 Demo 用 Apifox 联调。
+仓库只收录复现过程中的个人产出，不含上游代码与数据集。
+
+`PyTorch` `YOLOv5` `Flask` `Apifox`
+
+### 🔌 嵌入式 · [基于 STM32 的智能中药材储存柜](https://github.com/Sakinge/stm32-smart-herb-cabinet)
+
+课程小组项目（5 人，本人任组长）。STM32F103 实现四季温湿度模拟：4 组数码管动态扫描、
+12 颗三色灯三级指示、按键交互、安全期倒计时与独立看门狗，有完整实物演示视频。
+
+`STM32` `C` `Keil MDK` `标准外设库`
+
+---
+
+## 技术栈
+
+| 分类 | 技术 |
+|---|---|
+| 语言 | Python · C · JavaScript · SQL |
+| 后端 | Flask · SQLAlchemy · RESTful API · waitress |
+| 前端 | Jinja2 · 原生 JS · Chart.js |
+| AI / ML | PyTorch · YOLOv5 · iTransformer · DQN/DDQN · DeepSeek API |
+| 嵌入式 | STM32F103 · 标准外设库 · Keil MDK · GPIO / 定时器 / 看门狗 |
+| 工具 | Git · Conda · Apifox · Linux |
+
+---
+
+## 联系
+
+- 📮 邮箱：**cokanhok@gmail.com**
+- 💻 GitHub：**[@Sakinge](https://github.com/Sakinge)**
+
+<sub>这里列出的每个项目都能在仓库里找到代码、训练结果或实物演示 —— 欢迎点开看看。</sub>
