@@ -22,7 +22,7 @@
 
 ### 🌿 应用 · [PlantVision Studio 植物识别工作台](https://github.com/Sakinge/plant-vision-studio)
 
-一个 Flask 服务、两个识别引擎：PlantNet 云端物种识别 + YOLOv8 本地目标检测。
+一个 Flask 服务、两个识别引擎，**同一个识别页可切换**：PlantNet 云端物种识别 / YOLOv8 本地目标检测（没配 Key 也能用）。
 前端是 5 页单页应用，含 10+ 个 Chart.js 图表、识别历史与数据统计。
 
 `Flask` `YOLOv8` `PlantNet API` `Chart.js`
