@@ -1,6 +1,6 @@
 <div align="center">
 
-# 你好，我是 Sakinge 👋
+# 你呀，这里是 Sakinge 👋
 
 **从 Web 全栈到嵌入式 —— 喜欢把想法做成能真正跑起来的东西**
 
