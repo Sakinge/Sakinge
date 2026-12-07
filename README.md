@@ -20,6 +20,13 @@
 
 `Flask` `SQLite` `DeepSeek API` `Chart.js` `Jinja2`
 
+### 🌿 应用 · [PlantVision Studio 植物识别工作台](https://github.com/Sakinge/plant-vision-studio)
+
+一个 Flask 服务、两个识别引擎：PlantNet 云端物种识别 + YOLOv8 本地目标检测。
+前端是 5 页单页应用，含 10+ 个 Chart.js 图表、识别历史与数据统计。
+
+`Flask` `YOLOv8` `PlantNet API` `Chart.js`
+
 ### 📈 时序预测 · [基于 iTransformer 的 PWV 预测](https://github.com/Sakinge/pwv-forecast-itransformer)
 
 用 iTransformer（ICLR 2024）做可降水量的多步预测，独立完成 5 组对照实验与 5 次训练。
