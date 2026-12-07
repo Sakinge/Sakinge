@@ -83,6 +83,5 @@
 
 - 📮 邮箱：**sakinga@foxmail.com**
 - 💻 GitHub：**[@Sakinge](https://github.com/Sakinge)**
-- 🌐 作品集：**[sakinge.github.io](https://sakinge.github.io)**
 
 <sub>这里列出的每个项目都能在仓库里找到代码、训练结果或实物演示 —— 欢迎点开看看。</sub>
