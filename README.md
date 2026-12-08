@@ -33,6 +33,7 @@
 
 一个 Flask 服务、两个识别引擎，**同一个识别页可切换**：PlantNet 云端物种识别 / YOLOv8 本地目标检测（没配 Key 也能用）。
 前端是 5 页单页应用，含 10+ 个 Chart.js 图表、识别历史与数据统计。
+**已上线：<https://plant.sakinge.com>**（自有域名 + Nginx + Let's Encrypt，线上为云端识别版）。
 
 `Flask` `YOLOv8` `PlantNet API` `Chart.js`
 
